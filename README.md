@@ -43,8 +43,8 @@
 
 | Product | Description | Features |
 |:--|:--|:--|
+| [**Samagra AI**](https://github.com/hari7261/Samagra-AI) | Multi-tenant AI recruitment and hiring operations platform. | Resume parsing · Evidence-backed skills and experience scoring · Candidate CRM · Branded careers portals · Interview scheduling and conflict detection · AI hiring summaries · Tenant isolation and audit logs |
 | [**Sarvadrik AI**](https://chat-enterprise-two.vercel.app/) | AI services platform for building and deploying intelligent business solutions | **AI Agents** · **Customer Automation** · **Knowledge Workflows** · **AI Chat** · **Business Automation** · **Agent Workflows** · **Knowledge Base** · **Enterprise AI** |
-| [**Niyuktii**](https://niyuktii.vercel.app/) | Multi-tenant AI recruitment ATS & Talent CRM for structured hiring operations | **AI Qualification Engine** · **Evidence-Backed Candidate Evaluation** · **Resume Parsing** · **Weighted Skills & Experience Analysis** · **Transparent Candidate Scoring** · **Candidate 360°** · **Recruitment CRM** · **Requisitions & Applicant Pipelines** · **Stage Tracking** · **Role-Based Workflows** · **Interview Scheduling** · **Google Calendar** · **Google Meet** · **Zoom** · **Calendar Conflict Detection** · **Interview Rubrics** · **AI Interview Summaries** · **Audit Logs** · **Activity History** |
 | [**Niyojitaa**](https://niyojitaa.vercel.app/) | Autonomous AI email operations platform for enterprise communication workflows | **Inbox Triage** · **AI Email Drafting** · **Multi-Turn Context** · **Email Classification** · **Thread Intelligence** · **Policy Guardrails** · **DLP & PII Protection** · **Human-in-the-Loop** · **Gmail Integration** · **Microsoft 365** · **Mailbox Synchronization** · **Approval Workflows** · **Audit Logs** · **Enterprise Controls** |
 
 
