@@ -43,7 +43,7 @@
 
 | Product | Description | Features |
 |:--|:--|:--|
-| [**Samagra AI**](https://github.com/hari7261/Samagra-AI) | Multi-tenant AI recruitment and hiring operations platform. | Resume parsing · Evidence-backed skills and experience scoring · Candidate CRM · Branded careers portals · Interview scheduling and conflict detection · AI hiring summaries · Tenant isolation and audit logs |
+| [**Samagra AI**](https://github.com/hari7261/Samagra-AI) | Autonomous AI recruitment orchestration platform, from application intake to interview scheduling. | **Recruitment Automode** · **Dual-AI Qualification Engine** · **Evidence-Backed Scoring** · **Auto-Shortlisting & Configurable Rejection** · **Autonomous Interview Booking** · **Calendar & Email Automation** · **Recoverable Workflows** · **Human-in-the-Loop Governance** |
 | [**Sarvadrik AI**](https://chat-enterprise-two.vercel.app/) | AI services platform for building and deploying intelligent business solutions | **AI Agents** · **Customer Automation** · **Knowledge Workflows** · **AI Chat** · **Business Automation** · **Agent Workflows** · **Knowledge Base** · **Enterprise AI** |
 | [**Niyojitaa**](https://niyojitaa.vercel.app/) | Autonomous AI email operations platform for enterprise communication workflows | **Inbox Triage** · **AI Email Drafting** · **Multi-Turn Context** · **Email Classification** · **Thread Intelligence** · **Policy Guardrails** · **DLP & PII Protection** · **Human-in-the-Loop** · **Gmail Integration** · **Microsoft 365** · **Mailbox Synchronization** · **Approval Workflows** · **Audit Logs** · **Enterprise Controls** |
 
